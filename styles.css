@@ -13,7 +13,7 @@
 =========================== */
 
 :root{
-    --cm-primary: #0d9488;
+    --cm-primary: #0f766e;;
     --cm-bg: #f8fafc;
 }
 
@@ -45,7 +45,7 @@ body{
 
 .cm-grid{
     display:grid;
-    grid-template-columns:repeat(auto-fit, minmax(200px, 1fr));
+    grid-template-columns:repeat(auto-fill, minmax(200px, 1fr));
     gap:1rem;
 }
 
